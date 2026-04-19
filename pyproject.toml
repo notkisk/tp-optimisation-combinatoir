@@ -1,0 +1,10 @@
+[project]
+name = "tp-optimisation-combinatoir"
+version = "0.1.0"
+description = "Greedy, local search, and simulated annealing for TSP and Knapsack"
+requires-python = ">=3.10"
+
+authors = [{name = "Codex"}]
+
+[tool.ruff]
+line-length = 100
